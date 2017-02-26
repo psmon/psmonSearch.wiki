@@ -2,7 +2,7 @@
 ![초안](http://psmon.x-y.net/doc/img/basiccomponent.PNG)
 
 
-## 서치 엔진 제작중
+## 피스몬 서치 사용 플래폼 요악
 
 사용 플래폼 요약
 
